@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const gmailResult = document.querySelector('#gmail_result');
 
     // Gmail usernames may contain letters, digits and dots. A +tag is also valid.
-    const gmailPattern = /^(?=.{6,30}(?:\+[a-z0-9]+(?:[._-]?[a-z0-9]+)*)?@gmail\.com$)(?!.*\.\.)[a-z0-9](?:[a-z0-9.]?[a-z0-9])*(?:\+[a-z0-9]+(?:[._-]?[a-z0-9]+)*)?@gmail\.com$/i;
+    const gmailPattern = /^[A-Za-z0-9._%+-]+@gmail\.com$/;
 
     const checkGmail = () => {
         const email = gmailInput.value.trim();
